@@ -1,3 +1,8 @@
+<img width="1917" height="1079" alt="Image" src="https://github.com/user-attachments/assets/57024e2e-274c-4543-b6b3-aaf35ee2e8b5" />
+
+<img width="746" height="912" alt="Image" src="https://github.com/user-attachments/assets/2170b52b-64fa-4294-9974-6962ebdf6ef7" />
+
+
 # 🍽️ Controle Diário de Calorias e Proteínas
 
 Este projeto é um site simples e interativo para controle diário de alimentação, com foco em **calorias** e **proteínas**.
